@@ -1,0 +1,15 @@
+# Временные файлы извлечения
+_*.txt
+_*.log
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Редакторы
+.vscode/
+.idea/
+
+# Временные файлы Office
+~$*.docx
